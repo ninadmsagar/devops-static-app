@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevOps CI/CD Application</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #141e30, #243b55);
+        color: white;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 750px;
+        width: 100%;
+        padding: 45px 30px;
+        text-align: center;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        font-size: 34px;
+        margin-bottom: 18px;
+      }
+
+      .description {
+        font-size: 17px;
+        color: #d6e4f0;
+        line-height: 1.7;
+      }
+
+      .status {
+        display: inline-block;
+        margin: 25px 0;
+        padding: 12px 24px;
+        background: #16865c;
+        border-radius: 30px;
+        font-weight: bold;
+      }
+
+      .details {
+        margin-top: 20px;
+        padding: 20px;
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 12px;
+        line-height: 2;
+      }
+
+      footer {
+        margin-top: 25px;
+        color: #b7c9dc;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Welcome to My DevOps Project!</h1>
+
+      <p class="description">
+        This application is automatically built and deployed using a complete
+        CI/CD pipeline.
+      </p>
+
+      <div class="status">Application Running Successfully</div>
+
+      <div class="details">
+        <p><strong>Source Code:</strong> GitHub</p>
+        <p><strong>Automation:</strong> Jenkins</p>
+        <p><strong>Containerization:</strong> Docker</p>
+        <p><strong>Registry:</strong> Docker Hub</p>
+        <p><strong>Orchestration:</strong> Kubernetes (KIND)</p>
+        <p><strong>Replicas:</strong> 3 Pods</p>
+      </div>
+
+      <footer>End-to-End DevOps CI/CD Assignment | AWS</footer>
+    </div>
+  </body>
+</html>
